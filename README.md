@@ -15,6 +15,7 @@
 | 2026-12-23 | [Opus 5.6 动态设计工作室完整指南](guides/video/2026-12-23-woodxbt-opus-5.6-motion-studio/) | [@woodxbt](https://x.com/woodxbt/status/2135151437453631831) | 视频 | 用 7 个 agent 做代码动画、3D 和带声音的短片，含全部脚本与提示词 |
 | 2026-12-23 | [Muse Video 2 真实感](guides/video/2026-12-23-billelxyz-muse-video-2-realism/) | [@billelxyz](https://x.com/billelxyz/status/2134231591895322866) | 视频 | 用 Muse Video 2 做真实感 UGC 视频：6 条真实感规则与可复用提示词骨架 |
 | 2026-12-24 | [用 Claude 在 Blender 做 3D](guides/video/2026-12-24-semichenkko-claude-blender-3d/) | [@semichenkko](https://x.com/semichenkko/status/2125607927939551327) | 视频 | Claude + Blender MCP/无头脚本建 3D 模型与场景，复刻 3D 视频；与 Opus 5.6 动态设计指南配套 |
+| 2026-12-24 | [seeco Motion Studio skill](guides/video/2026-12-24-seeconvm-motion-studio-skill/) | [@seeconvm](https://x.com/seeconvm/status/2135858026498428935) | 视频 | 现成 Claude Code skill 包：代码做动画 + 去 AI 味看图循环，含 18 工具仓库选型；skill 本体在 skills/motion-studio |
 
 ## 分类（按用途）
 

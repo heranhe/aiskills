@@ -1,0 +1,56 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>stage</title>
+<style>
+  html, body { margin: 0; background: #0b0b0c; overflow: hidden }
+  canvas { display: block }
+</style>
+<canvas id="c"></canvas>
+<script>
+// Seeded random. Loaded first, so libraries that call Math.random repeat too.
+function seeded(seed) {
+  return () => {
+    seed = (seed + 0x6d2b79f5) | 0;
+    let x = Math.imul(seed ^ (seed >>> 15), 1 | seed);
+    x = (x + Math.imul(x ^ (x >>> 7), 61 | x)) ^ x;
+    return ((x ^ (x >>> 14)) >>> 0) / 4294967296;
+  };
+}
+Math.random = seeded(1);
+</script>
+<script type="module">
+// For three.js: add an import map above this script that points to your local copy, then import it here.
+const width = 1080, height = 1350, fps = 60, duration = 8;
+const canvas = document.getElementById('c');
+const ratio = window.devicePixelRatio;             // --scale 0.5 arrives here, so drafts are really cheaper
+canvas.width = width * ratio; canvas.height = height * ratio;
+canvas.style.width = width + 'px'; canvas.style.height = height + 'px';
+const ctx = canvas.getContext('2d');               // for three.js: renderer.setPixelRatio(ratio), setSize(width, height)
+ctx.scale(ratio, ratio);
+
+const clamp = (x) => Math.min(1, Math.max(0, x));
+const ease = (x) => { x = clamp(x); return x * x * x * (x * (6 * x - 15) + 10); };
+
+// Where the hero is at time t. Keep positions in one place: seek draws them, probe reports them.
+function pose(t) {
+  return { ball: [300 + 480 * ease(t / duration), 675, 0] };
+}
+
+function seek(t) {
+  const p = pose(t);
+  ctx.fillStyle = '#141316'; ctx.fillRect(0, 0, width, height);
+  ctx.fillStyle = '#f3ecdf'; ctx.beginPath(); ctx.arc(p.ball[0], p.ball[1], 90, 0, 7); ctx.fill();
+}
+
+const ready = document.fonts.ready;                // add models, textures and baked physics here
+window.studio = { width, height, fps, duration, ready, seek, probe: pose, contacts: {}, hits: [] };
+
+// ?t=2.5 shows one moment. ?shoot leaves drawing to the script. Otherwise it plays live.
+const q = new URLSearchParams(location.search);
+await ready;
+if (q.has('t')) seek(parseFloat(q.get('t')));
+else if (!q.has('shoot')) {
+  const loop = (ms) => { seek((ms / 1000) % duration); requestAnimationFrame(loop); };
+  requestAnimationFrame(loop);
+}
+</script>
