@@ -5,14 +5,15 @@
 ## 怎么用
 
 - Mac 上 clone 一次，之后 `git pull` 同步全部收藏。
-- 用某篇时，在 Claude Code 里引用它的 `original.md` 路径，或让它先搜这个仓库。
-- 每篇收藏一个文件夹：`original.md` 是提取的全文，`README.md` 是中文摘要和用法。
+- 用某篇时，在 Claude Code 里引用它的文件夹路径，或让它先搜这个仓库。
+- 每篇收藏一个文件夹：`README.md` 是中文摘要和用法；有提取全文时另放 `original.md`，只有链接收藏时在 README 里给出原链接。
 
 ## 索引
 
 | 日期 | 标题 | 来源 | 分类 | 用途 |
 | --- | --- | --- | --- | --- |
 | 2026-12-23 | [Opus 5.6 动态设计工作室完整指南](guides/video/2026-12-23-woodxbt-opus-5.6-motion-studio/) | [@woodxbt](https://x.com/woodxbt/status/2135151437453631831) | 视频 | 用 7 个 agent 做代码动画、3D 和带声音的短片，含全部脚本与提示词 |
+| 2026-12-23 | [Muse Video 2 真实感](guides/video/2026-12-23-billelxyz-muse-video-2-realism/) | [@billelxyz](https://x.com/billelxyz/status/2134231591895322866) | 视频 | 角色设定图 + 产品参考图 + 10 段式提示词，做不像广告的 15 秒真实生活片段，含填空骨架与本地实测记录 |
 
 ## 分类（按用途）
 
