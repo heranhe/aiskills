@@ -12,9 +12,21 @@
 
 | 日期 | 标题 | 来源 | 分类 | 用途 |
 | --- | --- | --- | --- | --- |
-| 2026-12-23 | [Opus 5.6 动态设计工作室完整指南](guides/motion-design/2026-12-23-woodxbt-opus-5.6-motion-studio/) | [@woodxbt](https://x.com/woodxbt/status/2135151437453631831) | motion-design | 用 7 个 agent 做代码动画、3D 和带声音的短片，含全部脚本与提示词 |
+| 2026-12-23 | [Opus 5.6 动态设计工作室完整指南](guides/video/2026-12-23-woodxbt-opus-5.6-motion-studio/) | [@woodxbt](https://x.com/woodxbt/status/2135151437453631831) | 视频 | 用 7 个 agent 做代码动画、3D 和带声音的短片，含全部脚本与提示词 |
+
+## 分类（按用途）
+
+文件夹用英文名方便引用，索引里显示中文。分类有第一篇收藏时才建目录，不预建空目录；一篇跨多个用途时放主要用途，其余写进索引的用途列。
+
+- `guides/video/` — 视频：动画、短片、剪辑、视频生成
+- `guides/image/` — 图片：生图、修图、海报、视觉素材
+- `guides/social-media/` — 自媒体：选题、文案、涨粉、平台运营
+- `guides/ui-design/` — UI 设计：界面、交互、设计系统
+- `guides/coding/` — 编程开发：写代码、Agent 工作流、开发工具
+- `guides/business/` — 商业变现：产品、定价、获客、售卖
+- `guides/other/` — 其他：暂时归不进上面的
 
 ## 目录
 
-- `guides/` — 完整指南与长文收藏，按分类分子目录
+- `guides/` — 完整指南与长文收藏，按上面的用途分类
 - `skills/` — 整理成 Claude Code skill 格式、可直接复制到 `.claude/skills/` 的收藏
