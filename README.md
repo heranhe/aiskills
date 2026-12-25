@@ -16,6 +16,7 @@
 | 2026-12-23 | [Muse Video 2 真实感](guides/video/2026-12-23-billelxyz-muse-video-2-realism/) | [@billelxyz](https://x.com/billelxyz/status/2134231591895322866) | 视频 | 用 Muse Video 2 做真实感 UGC 视频：6 条真实感规则与可复用提示词骨架 |
 | 2026-12-24 | [用 Claude 在 Blender 做 3D](guides/video/2026-12-24-semichenkko-claude-blender-3d/) | [@semichenkko](https://x.com/semichenkko/status/2125607927939551327) | 视频 | Claude + Blender MCP/无头脚本建 3D 模型与场景，复刻 3D 视频；与 Opus 5.6 动态设计指南配套 |
 | 2026-12-24 | [seeco Motion Studio skill](guides/video/2026-12-24-seeconvm-motion-studio-skill/) | [@seeconvm](https://x.com/seeconvm/status/2135858026498428935) | 视频 | 现成 Claude Code skill 包：代码做动画 + 去 AI 味看图循环，含 18 工具仓库选型；skill 本体在 skills/motion-studio |
+| 2026-12-25 | [444 Labs / Motion Studio](guides/video/2026-12-25-444-motion-studio/) | Ran 粘贴的 SKILL.md | 视频 | 80 行精简导演规则：五引擎路由、effort 成本控制、单时钟确定性、盲评 A/B 与量化 QA；skill 本体在 skills/444-motion-studio |
 
 ## 分类（按用途）
 
